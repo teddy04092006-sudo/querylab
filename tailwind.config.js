@@ -1,0 +1,1 @@
+export default { content: ["./index.html","./src/**/*.{ts,tsx}"], theme: { extend: { fontFamily: { sans: ["Be Vietnam Pro","system-ui","sans-serif"], mono: ["JetBrains Mono","monospace"] } } }, plugins: [] }
